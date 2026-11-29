@@ -205,7 +205,7 @@ server.registerTool(
       "List Shopify App Store apps and Chrome Web Store extensions by category, keyword, or listing URL. Give Shopify category slugs or URLs (marketing-and-conversion-marketing-email-marketing), Chrome categories (productivity/workflow), keywords, or apps.shopify.com and chromewebstore.google.com listing URLs. Each app is one row: name, rating, review count, Shopify pricing line and Built for Shopify flag, or Chrome users and version, plus the developer name, website, registrable domain, address, country, and on Chrome the published email and phone. Apps below min_rating or min_reviews are skipped and not billed. Input with nothing to run comes back as one free row with error_reason input_invalid. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN; Apify charges per app row.",
     annotations: {
       title: "List Shopify apps and Chrome extensions with their developers",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: false,
       openWorldHint: true,
