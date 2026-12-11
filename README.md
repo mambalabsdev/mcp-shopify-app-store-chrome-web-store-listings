@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Shopify App Store and Chrome Web Store Listings actor on Apify. Give it categories, keywords, or listing URLs. It returns one row per app with the app's numbers and its developer's own website and domain.
 
+![Shopify App Store and Chrome Web Store Listings output sample](docs/screenshots/shopify-app-store-chrome-web-store-listings.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
