@@ -19,7 +19,7 @@ An MCP server for the Mamba Labs Shopify App Store and Chrome Web Store Listings
 
 ## What it does
 
-- **Shopify App Store**: apps per category (24 per page, paged), or by keyword matched against every app name in the store's app list. Rating, reviews, pricing line, Built for Shopify flag, launch date, developer page, website, address.
+- **Shopify App Store**: apps per category (24 per page, paged), or by keyword matched against every app name in the store's app list. Rating, reviews, pricing line, plan count and lowest paid plan, Built for Shopify flag, launch date, developer page, website, address.
 - **Chrome Web Store**: extensions per category (about 32 per category page), or by keyword across the categories. Rating, exact rating count, users, version, last update, developer website, address, email, and phone.
 - **Developer domain**: the registrable domain of the developer website on every row, ready to join to a company list.
 
